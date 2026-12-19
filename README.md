@@ -8,10 +8,11 @@
 <p align="center">   <img src="internal/web/asset/xor-logo.png" alt="XOR Logo" width="180"> </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-Go-00ADD8?style=for-the-badge&logo=go" alt="Developed with Go">
-  <img src="https://img.shields.io/badge/AI-Powered-7B61FF?style=for-the-badge" alt="AI Powered">
-  <img src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+  <a href="https://github.com/your-org/xor/releases"><img src="https://img.shields.io/badge/version-v1-blue.svg" alt="Version"></a>
+  <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go"></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/Xor-AI%20Autonomous%20Pentest-8A2BE2" alt="Xor AI Autonomous Pentest">
 </p>
 
 ---
