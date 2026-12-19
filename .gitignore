@@ -1,0 +1,41 @@
+# XOR compiled binary
+/xor
+
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+keys/
+*.pem
+*.key
+*.crt
+
+# Local data and database files
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Go build artifacts
+*.exe
+*.test
+*.out
+coverage.*
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
