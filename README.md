@@ -1,18 +1,22 @@
 # XOR — Autonomous Security Intelligence
 
-\<p align="center">
-&#x20; \<strong>AI-Powered Autonomous Penetration Testing Engine\</strong>
-\</p>
+<p align="center">
+&#x20; <strong>AI-Powered Autonomous Penetration Testing Engine</strong>
+</p>
 
-\<p align="center">   \<em>Think. Analyze. Test. Secure.\</em> \</p>
+<p align="center">   <em>Think. Analyze. Test. Secure.</em> </p>
+<p align="center">   <img src="internal/web/asset/xor-logo.png" alt="XOR Logo" width="180"> </p>
 
-\<p align="center">   \<img src="internal/web/asset/xor-logo.png" alt="XOR Logo" width="180"> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Go-00ADD8?style=for-the-badge&logo=go](https://img.shields.io/badge/Language-Go-00ADD8?style=for-the-badge\&logo=go)" alt="Go">   \<img src="[https://img.shields.io/badge/AI-Powered-7B61FF?style=for-the-badge](https://img.shields.io/badge/AI-Powered-7B61FF?style=for-the-badge)" alt="AI Powered">   \<img src="[https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql](https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql)" alt="PostgreSQL">   \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)" alt="MIT License"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Go-00ADD8?style=for-the-badge&logo=go" alt="Developed with Go">
+  <img src="https://img.shields.io/badge/AI-Powered-7B61FF?style=for-the-badge" alt="AI Powered">
+  <img src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+</p>
 
 ---
 
-\<p align="center">   \<img src="internal/web/asset/dashboard.png" alt="XOR Logo" width="180"> \</p>
+<p align="center">   <img src="internal/web/asset/dashboard.png" alt="XOR Logo" width="900"> </p>
 
 ## Overview
 
@@ -55,7 +59,7 @@ XOR supports the following providers:
 
 Provider availability, model access, API limits, and pricing depend on the provider's own service.
 
-\<p align="center">   \<img src="internal/web/asset/provider.png" alt="XOR Logo" width="180"> \</p>
+<p align="center">   <img src="internal/web/asset/provider.png" alt="XOR Providers" width="900"> </p>
 
 ### 3. Autonomous Task Management
 
@@ -337,7 +341,7 @@ http://127.0.0.1:8787
 
 ### Create a security assessment
 
-\<p align="center">   \<img src="internal/web/asset/operations.png" alt="XOR Logo" width="180"> \</p>
+<p align="center">   <img src="internal/web/asset/operations.png" alt="XOR Operation" width="900"> </p>
 
 From the dashboard:
 
@@ -468,7 +472,7 @@ Project: [XOR](https://github.com/script-ill/xor)
 
 ---
 
-\<p align="center">   \<strong>XOR — Autonomous Security Intelligence\</strong>   \<br>   \<em>Think beyond traditional security testing.\</em> \</p>
+<p align="center">   <strong>XOR — Autonomous Security Intelligence</strong>   <br>   <em>Think beyond traditional security testing.</em> </p>
 
-\<p align="center">   Built for security research. Designed for responsible innovation. \</p>
+<p align="center">   Built for security research. Designed for responsible innovation. </p>
 
