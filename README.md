@@ -1,4 +1,4 @@
-# XOR — Autonomous Security Intelligence
+<h1 align="center"> XOR — Autonomous Security Intelligence </h1>
 
 <p align="center">
 &#x20; <strong>AI-Powered Autonomous Penetration Testing Engine</strong>
@@ -15,7 +15,6 @@
   <img src="https://img.shields.io/badge/Xor-AI%20Autonomous%20Pentest-8A2BE2" alt="Xor AI Autonomous Pentest">
 </p>
 
----
 
 <p align="center">   <img src="internal/web/asset/dashboard.png" alt="XOR Logo" width="900"> </p>
 
