@@ -462,8 +462,7 @@ See the [LICENSE](LICENSE) file for the complete license text.
 
 ---
 
-## Author:
-**Diriba Abera** <i>(Imin)</i>
+## Author: **Diriba Abera** <i>(Imin)</i>
 
 GitHub: [@script-ill](https://github.com/script-ill)
 Project: [XOR](https://github.com/script-ill/xor)
